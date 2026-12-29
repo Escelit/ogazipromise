@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# personal / local source assets (keep private)
+cv.pdf
+porfolio.jpeg
